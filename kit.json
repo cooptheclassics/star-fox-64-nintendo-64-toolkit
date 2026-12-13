@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "star-fox-64-nintendo-64-toolkit",
+  "name": "Star Fox 64 Co-op Kit",
+  "system": "Nintendo 64",
+  "edition": "USA v1.0",
+  "mode": "2-4 players fly through campaigns together",
+  "requirements": "Star Fox 64 USA v1.0 ROM, Nintendo 64 emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/star-fox-64-nintendo-64-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
